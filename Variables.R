@@ -37,3 +37,7 @@ c<-5
 a
 b
 c
+
+my_score<- 120
+my_score
+"variables can contain underscore letter but not special character"
