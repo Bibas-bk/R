@@ -19,3 +19,21 @@ num1 <- 3
 num2 <- 4
 sum <- num1+num2
 paste("sum of two numbers is ",sum)
+
+#assigning muliple variables 
+a <- 2
+b <- 3
+c<-3
+a*b*c
+
+"or in a single line "
+
+a<-2;b<-3;c<-4;
+a*b*c
+
+"assign single value to multiple elements"
+a<-b<-c<-3;
+c<-5
+a
+b
+c
